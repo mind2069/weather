@@ -314,11 +314,12 @@
     align-items: center;
     justify-content: center;
     box-sizing: border-box;
-    width: 6.25rem;
+    width: 9.375rem;
     height: 3.0625rem;
     padding: 0;
     line-height: 1;
     text-transform: none;
+    box-shadow: none;
 }
 
 .calendar .chart .navigator .arrow svg
