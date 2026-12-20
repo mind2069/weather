@@ -567,6 +567,7 @@ export default function Client({ session, forecastStart, forecastEnd }: ClientPr
                                                     <span className="symbol">°</span>
                                                     <span className="unit">{tempUnitSuffix}</span>
                                                 </span>
+                                                <span className="sep">/</span>
                                                 <span className="low">
                                                     <span className="value">{Math.round(item.tempMin)}</span>
                                                     <span className="symbol">°</span>
